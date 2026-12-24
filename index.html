@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReWear Lab</title>
+    
+    <script src="web_design/index.js"></script>
+    <link rel="stylesheet" href="web_design/index.css">
+</head>
+<body>
+
+    
+    <!-- 標頭 -->
+    <header>
+        <img class="logo" src="image/index image/logo.jpg" alt="ReWear Lab Logo">
+
+        <div>
+            <a class="header_option" href=""><img src="image/index image/shopping_cart.png" alt="shopping cart"></a>
+            <a class="header_option" href=""><img src="image/index image/member.png" alt="member"></a>
+        </div>
+    </header>
+
+    <!-- 選單 -->
+    <nav>
+        <a class="menu" href="">男裝</a>
+        <a class="menu" href="">女裝</a>
+        <a class="menu" href="">童裝</a>
+        <a class="menu" href="">我要賣</a>
+        <a class="menu" href="">認識我們</a>
+
+        <hr>
+    </nav>
+
+    <!-- 資訊呈現 -->
+    <main>
+        <!-- 幻燈片 (廣告) -->
+        <div class="AD">
+            <a class="AD_content" href="">廣告</a>
+        </div>
+
+        <!-- 內容 -->
+        <section class="category">
+            <div>
+                <a href="">男裝</a>
+            </div>
+
+            <div>
+                <a href="">女裝</a>
+            </div>
+
+            <div>
+                <a href="">童裝</a>
+            </div>
+        </section>
+
+        <section class="new">
+            <h3>新品</h3>
+
+            <div class="product" id="showNews">
+                <script>
+                    showProductInformation();
+                </script>
+            </div>
+        </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer>
+        <hr>
+
+        <div class="footer_information">
+            <div id="FI1">
+                <a href="https://www.instagram.com/rewearlab.tw?lqvp=MTk4OW1xYnc1cWpzdg==" target="_blank"><img src="image/index image/ig.png" alt="IG社群"></a>
+                <a href="https://www.threads.com/@rewearlab.tw" target="_blank"><img src="image/index image/theards.png" alt="Theards社群"></a>
+                <a href="https://www.facebook.com/share/1FpX66C4oY/" target="_blank"><img src="image/index image/fb.png" alt="FB社群"></a>
+            </div>
+
+            <div id="FI2">
+                <div class="FI2a"><a href="other_windows/TermsofUse.html">使用條款</a></div>
+                <div class="FI2a"><a href="">隱私權條款</a></div>
+            </div>
+        </div>
+
+        <h5>Copyright © 2026 團隊名稱. All rights reserved.</h5>
+        <br>
+        <h5>本網站僅供專案學習與練習使用，無任何商業用途；若有侵權請聯繫移除。</h5>
+    </footer>
+    
+</body>
+</html>
